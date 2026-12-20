@@ -8,6 +8,12 @@ academia: true
 
 <sup>#</sup> Equal contribution; <sup>*</sup> Corresponding author.
 
+**CWEFix: Constructing Software Defect Dataset via Repair Pattern Mining**
+***Zhipeng Xue***, *Shanshan Li, Zirui Chen, Shengbin Xu, Yuanliang Zhang, Zhouyang Jia, Xiangke Liao*
+In 2026 Journal of Software (**JOS**, CCF-A)
+Accepted as a Full Paper
+
+
 **Lost in Translation, Found in Summary: Summary-Driven Supervision for Cross-Language Code Retrieval**
 *Zhijie Liu, Yisi Liu, Linxi Jiang, Yutian Tang, Lili Xiao<sup>\*</sup>, **Zhipeng Xue<sup>\*</sup>***
 In 2026 The IEEE/ACM International Conference on Automated Software (**ASE'26**, CCF-A)
