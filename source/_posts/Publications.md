@@ -15,7 +15,7 @@ In 2027 The IEEE/ACM International Conference on Software Engineering (**ICSE'27
 Accepted as a Full Paper
 
 **Guarding the Exposure Window: Runtime Exploit Detection with Synthesized eBPF Monitors**
-*Shengbin Xu, Tianze Zhang,* ***Zhipeng Xue<sup>\*</sup>***, *Zhouyang Jia, Teng Wang, Yuanliang Zhang, Mingyang Geng, Shanshan Li*
+*Shengbin Xu, Tianze Zhang,* ***Zhipeng Xue<sup>\*</sup>***, *Zhouyang Jia, Teng Wang, Yuanliang Zhang, Mingyang Geng, Shanshan Li<sup>\*</sup>*
 In 2027 The IEEE/ACM International Conference on Software Engineering (**ICSE'27**, CCF-A)
 Accepted as a Full Paper
 
