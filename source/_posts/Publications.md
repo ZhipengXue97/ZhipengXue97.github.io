@@ -8,9 +8,25 @@ academia: true
 
 <sup>#</sup> Equal contribution; <sup>*</sup> Corresponding author.
 
+
+**TraceGuard: Secure Code Generation in LRMs Through Reasoning-Time Intervention**
+*Yifan Xie, **Zhipeng Xue<sup>\*</sup>**, Shengbin Xu, Zhouyang Jia, Deze Wang, Yuanliang Zhang, Yuchen Xie, Xiaodong Liu, Shanshan Li<sup>\*</sup>*
+In 2027 The IEEE/ACM International Conference on Software Engineering (**ICSE'27**, CCF-A)
+Accepted as a Full Paper
+
+**Guarding the Exposure Window: Runtime Exploit Detection with Synthesized eBPF Monitors**
+*Shengbin Xu, Tianze Zhang, **Zhipeng Xue<sup>\*</sup>**, Zhouyang Jia, Teng Wang, Yuanliang Zhang, Mingyang Geng, Shanshan Li*
+In 2027 The IEEE/ACM International Conference on Software Engineering (**ICSE'27**, CCF-A)
+Accepted as a Full Paper
+
+**Beyond Full-Trajectory Imitation: Localized Expert Supervision for Issue Reproduction**
+*Zirui Chen, **Zhipeng Xue**, Jiayuan Zhou, Xing Hu, Xin Xia, Xiaohu Yang*
+In 2027 The International Conference on Learning Representations (**ICLR'27**, CCF-A)
+Accepted as a Full Paper
+
 **CWEFix: Constructing Software Defect Dataset via Repair Pattern Mining**
 ***Zhipeng Xue***, *Shanshan Li, Zirui Chen, Shengbin Xu, Yuanliang Zhang, Zhouyang Jia, Xiangke Liao*
-In 2026 Journal of Software (**JOS**, CCF-A)
+In Journal of Software (**JOS**, CCF-A)
 Accepted as a Full Paper
 
 
